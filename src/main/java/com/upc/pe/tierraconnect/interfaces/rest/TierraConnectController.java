@@ -13,4 +13,9 @@ public class TierraConnectController {
     public String greeting3(@PathVariable String name) {
         return "Hello " + name + "!, Welcome to Tierra Connect!";
     }
+
+    @GetMapping("{nickname}")
+    public String greeting4(@PathVariable String nickname) {
+        return "Hello " + nickname + "!, Welcome to Tierra Connect!";
+    }
 }
